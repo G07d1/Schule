@@ -17,6 +17,7 @@ nur Dinge tun, die sich dort bedienen lassen (Merge über GitHub-Link, kein Term
 ```
 index.html            Startseite mit Kacheln (Web-App fürs iPad)
 manifest.webmanifest  apple-touch-icon.png  icon-512.png
+englisch/             Zwischenseite Englisch: Kacheln Vokabeln und Language Lessons (Units)
 vokabeln/             Vokabeltrainer: index.html, konzept.html, theme-wortwind.js
 mathe/                index.html (Menü), gleichungen.html, garage.html, kurzprobe.html
 nt/                   NT-Probe-Trainer (Strom, Magnetfeld, Bewegung): index.html
@@ -26,6 +27,9 @@ lernlandkarten/       Vorlagen der Lehrerin (siehe unten)
 ```
 Neue Tools (z. B. WiB) bekommen einen eigenen Unterordner und eine Kachel auf der
 Startseite.
+Fächer mit mehreren Tools bekommen eine Zwischenseite (Beispiel `englisch/`) mit eigenen
+Kacheln und einem Zurück-Link `../`. Die Tool-Ordner bleiben auf oberster Ebene
+(`vokabeln/` nicht verschieben, sonst brechen die Weiterleitungen aus den alten Repos).
 
 ## Regeln
 - Links und Skripte **relativ** (`texte.js`, `../`), nie mit `/Schule/…` oder
@@ -65,6 +69,9 @@ abgeleitet, nicht aus dem Gedächtnis erfunden.
   erfinden, sondern bei Markus nachfragen.
 - Jede Datei nennt oben Fach, Thema, Datum der Probe und die Lernziele als Liste.
 - Inhalte im Tool bleiben beim Wortlaut und Niveau der Karte (Fachbegriffe, Schreibweise).
+- Karten und Schulbuchseiten kommen oft als Screenshot. Sie werden abgetippt und von Markus
+  gegengelesen. **Das Repo ist öffentlich:** Screenshots und längere Originaltexte aus
+  Schulbuch oder Karte nicht ins Repo legen, nur Lernziele und eigene Zusammenfassungen.
 
 ## Arbeitsweise
 - Schrittweise, vor größeren Änderungen kurz ankündigen, was geplant ist.
