@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gleichungen üben</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbfcff;--grid:#e6edf9;--ink:#1c2848;--soft:#5a6788;--line:#c7d4ef;--card:#fff;--blue:#2f5bd6;--ok:#1b7f45;--okbg:#e3f5ea;--bad:#b73232;--badbg:#fbe8e8;--s1:#d93c4a;--s2:#e07f12;--s3:#2c8f45;--s4:#7a4bc2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121a30;--grid:#1b2645;--ink:#e6ecfb;--soft:#9aa7c7;--line:#2c3b66;--card:#19233f;--blue:#8aa9ff;--ok:#6fd99a;--okbg:#17362a;--bad:#ff9a9a;--badbg:#3a1f26}}
+:root[data-theme="dark"]{--paper:#121a30;--grid:#1b2645;--ink:#e6ecfb;--soft:#9aa7c7;--line:#2c3b66;--card:#19233f;--blue:#8aa9ff;--ok:#6fd99a;--okbg:#17362a;--bad:#ff9a9a;--badbg:#3a1f26}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:18px/1.45 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:1.7rem;margin:.2em 0 .1em}
+.sub{color:var(--soft);margin:0 0 18px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.lv{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 12px}
+.lv b{display:block;font-size:1.1rem}.lv span{color:var(--soft);font-size:.92rem}
+.lv:hover{border-color:var(--blue)}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:.92rem}
+.link{background:none;border:0;color:var(--blue);text-decoration:underline;padding:6px 0}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:6px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px}
+.lead{margin:0 0 6px;color:var(--soft)}
+.eq{font-size:1.75rem;font-weight:700;margin:4px 0 16px;letter-spacing:.01em}
+.m{font-variant-numeric:tabular-nums;font-weight:700}
+.row{display:flex;gap:8px;margin-bottom:12px}
+input{flex:1;min-width:0;font:inherit;font-size:1.3rem;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.chip{width:48px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:1.3rem}
+.btn{width:100%;padding:13px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:1.05rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0e1630}}
+:root[data-theme="dark"] .btn{color:#0e1630}
+.btn:disabled{opacity:.5}
+.opt{display:block;width:100%;text-align:left;padding:13px 14px;margin:0 0 10px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:1.25rem;font-weight:700}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.res{padding:10px 12px;border-radius:10px;font-weight:700;margin:14px 0 8px}
+.res.ok{background:var(--okbg);color:var(--ok)}.res.bad{background:var(--badbg);color:var(--bad)}
+h3{font-size:1rem;margin:14px 0 4px}
+.note{color:var(--bad);margin:0 0 10px}
+.probe p{margin:2px 0}
+.steps{list-style:none;padding:0;margin:8px 0 0}
+.steps li{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px}
+.steps small{display:block;color:var(--soft);line-height:1.2}
+.n{flex:none;width:26px;height:26px;border-radius:50%;color:#fff;text-align:center;line-height:26px;font-size:.9rem;margin-top:2px}
+.s1{background:var(--s1)}.s2{background:var(--s2)}.s3{background:var(--s3)}.s4{background:var(--s4)}
+summary{cursor:pointer;color:var(--blue);margin-top:10px}
+.next{margin-top:16px}
+.score{font-size:2.4rem;font-weight:700;margin:6px 0}
+.help{display:block;width:100%;margin-top:10px;padding:11px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-weight:700}.hint{margin-top:10px;padding:10px 12px;border-left:5px solid var(--s2);background:var(--paper);border-radius:6px}
+.gap{height:10px}
+</style></head><body><main id="app"></main>
+<script>
+const $=s=>document.querySelector(s);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const F=(n,d=1)=>{if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;return{n:n/g,d:d/g}};
+const mul=(a,b)=>F(a.n*b.n,a.d*b.d),add=(a,b)=>F(a.n*b.d+b.n*a.d,a.d*b.d),eq=(a,b)=>a.n===b.n&&a.d===b.d;
+const num=n=>n<0?'−'+(-n):''+n;
+const str=f=>(f.n<0?'−':'')+Math.abs(f.n)+(f.d>1?'/'+f.d:'');
+const signed=n=>n<0?'− '+(-n):'+ '+n;
+const fx=a=>a===1?'x':a===-1?'−x':num(a)+'x';
+const xt=n=>(n<0?'− ':'+ ')+fx(Math.abs(n));
+const poly=(a,b)=>{let s=a?fx(a):'';if(b)s+=s?(b<0?' − ':' + ')+Math.abs(b):num(b);return s||'0'};
+const rnd=(lo,hi)=>lo+Math.floor(Math.random()*(hi-lo+1));
+const nz=(lo,hi)=>{let v;do v=rnd(lo,hi);while(!v);return v};
+const pickOne=a=>a[rnd(0,a.length-1)];
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+function parse(s){s=s.replace(/[−–—]/g,'-').replace(/\s/g,'').replace(',','.');
+ let m=s.match(/^(-?\d+)\/(\d+)$/);if(m)return +m[2]?F(+m[1],+m[2]):null;
+ m=s.match(/^(-?)(\d+)(?:\.(\d+))?$/);if(!m)return null;
+ const dec=m[3]||'',n=+(m[2]+dec),d=Math.pow(10,dec.length);return F(m[1]?-n:n,d)}
+
+function genMC(){const p=rnd(2,12),a=nz(-6,6),b=nz(-9,9),m=Math.random()<.6;
+ const sa=m?-a:a,sb=m?p-b:p+b;
+ const ex=m?`${p} ${xt(-a)} ${signed(-b)}`:`${p} ${xt(a)} ${signed(b)}`;
+ const opts=shuffle([[a,p+b],[-a,p+b],[a,p-b],[-a,p-b]].map(([x,y])=>poly(x,y)));
+ const q=`${p} ${m?'−':'+'} (${poly(a,b)})`;
+ return{kind:'mc',key:q,q,ex,right:poly(sa,sb),opts,rule:m?'Ein Minus vor der Klammer kehrt alle Vorzeichen in der Klammer um.':'Ein Plus vor der Klammer lässt die Vorzeichen gleich.'}}
+
+function genSolve(t,frac){let aL,bL,aR,bR,eqs,ex;
+ if(t==='t1'){const a=rnd(2,5),b=nz(-6,6),c=nz(-9,9),x0=nz(-6,8);let d=a*(x0-b)+c;if(frac)d=rnd(-5,20);
+  eqs=`${a}(${poly(1,-b)}) ${signed(c)} = ${num(d)}`;ex=`${fx(a)} ${signed(-a*b)} ${signed(c)} = ${num(d)}`;aL=a;bL=c-a*b;aR=0;bR=d}
+ else if(t==='t2'){const p=rnd(2,12),a=nz(-5,5),b=nz(-8,8),x0=nz(-6,8),s=Math.random()<.65?-1:1;let e=s*a*x0+p+s*b;if(frac)e=rnd(-6,12);
+  eqs=`${p} ${s<0?'−':'+'} (${poly(a,b)}) = ${num(e)}`;ex=`${p} ${xt(s*a)} ${signed(s*b)} = ${num(e)}`;aL=s*a;bL=p+s*b;aR=0;bR=e}
+ else if(t==='t5'){const s=Math.random()<.65?-1:1;let a,b,c,d,x0,e;
+  do{a=rnd(3,9);b=rnd(1,4);c=nz(-8,8);d=rnd(1,5);x0=nz(-6,8);e=(a+s*b-d)*x0+s*c}while(a+s*b===d||a+s*b===0||e===0);
+  if(frac)e=nz(-12,15);
+  eqs=`${fx(a)} ${s<0?'−':'+'} (${poly(b,c)}) = ${poly(d,e)}`;ex=`${fx(a)} ${xt(s*b)} ${signed(s*c)} = ${poly(d,e)}`;aL=a+s*b;bL=s*c;aR=d;bR=e}
+ else if(t==='t3'){const a=rnd(2,6);let c=rnd(1,6);while(c===a)c=rnd(1,6);const b=nz(-6,6);let x0,d;
+  do{x0=nz(-6,8);d=frac?nz(-9,15):a*b+(a-c)*x0}while(d===0);
+  eqs=`${a}(${poly(1,b)}) = ${poly(c,d)}`;ex=`${fx(a)} ${signed(a*b)} = ${poly(c,d)}`;aL=a;bL=a*b;aR=c;bR=d}
+ else{let a,b,c,d,k=0;
+  do{a=rnd(2,6);c=rnd(1,6);b=nz(-6,6);d=nz(-6,6);k++}while((c===a||(!frac&&(c*d-a*b)%(a-c)!==0))&&k<500);
+  if(c===a)c=a+1;
+  eqs=`${a}(${poly(1,b)}) = ${c}(${poly(1,d)})`;ex=`${fx(a)} ${signed(a*b)} = ${fx(c)} ${signed(c*d)}`;aL=a;bL=a*b;aR=c;bR=c*d}
+ const sol=F(bR-bL,aL-aR);
+ return{kind:'solve',key:eqs,eq:eqs,aL,bL,aR,bR,sol,rule:(t==='t2'||t==='t5')?RM:RF,steps:[ex,`${poly(aL,bL)} = ${poly(aR,bR)}`,`${fx(aL-aR)} = ${num(bR-bL)}`,`x = ${str(sol)}`]}}
+
+function genFree(frac){const k=Math.random()<.7?0:rnd(1,2);let a,b,aL=1,bL=0,eqs,hints,op;
+ if(k===0){a=pickOne([2,3,4,5,6,7,8,9,-2,-3,-4,-5,-6,-7,-9]);b=a*nz(-9,9);if(frac)b=nz(-12,15);aL=a;eqs=`${fx(a)} = ${num(b)}`;op=`beide Seiten : ${num(a)}`;
+  hints=[`Vor dem x steht ${num(a)}. Das heißt: ${num(a)} mal x. Das Gegenteil von mal ist geteilt.`,`Teile beide Seiten durch ${num(a)}.${a<0?' Gleiche Vorzeichen ergeben Plus, verschiedene ergeben Minus.':''}`,`Rechne ${num(b)} : ${num(a)}.`]}
+ else if(k===1){a=rnd(1,12);b=nz(-9,12)+a;bL=a;eqs=`x + ${a} = ${num(b)}`;op=`beide Seiten − ${a}`;hints=[`Links wird ${a} addiert. Das Gegenteil von plus ist minus.`,`Rechne auf beiden Seiten − ${a}.`,`Rechne ${num(b)} − ${a}.`]}
+ else{a=rnd(1,12);b=nz(-9,12)-a;bL=-a;eqs=`x − ${a} = ${num(b)}`;op=`beide Seiten + ${a}`;hints=[`Links wird ${a} abgezogen. Das Gegenteil von minus ist plus.`,`Rechne auf beiden Seiten + ${a}.`,`Rechne ${num(b)} + ${a}.`]}
+ const sol=F(b-bL,aL);
+ return{kind:'solve',key:eqs,eq:eqs,aL,bL,aR:0,bR:b,sol,hints,labels:['Gegenoperation','Ergebnis'],steps:[`${eqs}  →  ${op}`,`x = ${str(sol)}`]}}
+const LV=[
+ {t:'Klammern auflösen',d:'Plus oder Minus vor der Klammer, Antwort per Auswahl'},
+ {t:'+ oder − vor der Klammer',d:'Zum Beispiel 10 − (3x + 4) = 1 oder 4 + (2x − 1) = 9'},
+ {t:'x auf beiden Seiten',d:'Zum Beispiel 7x − (2x + 3) = x + 9'},
+ {t:'Zahl vor der Klammer',d:'Zum Beispiel 2(x − 3) + 5 = 17. Erst üben, wenn das im Unterricht dran war.'},
+ {t:'Gemischt',d:'Alles zusammen, wie in der Kurzprobe (10 Aufgaben)'},
+ {t:'Letzter Schritt: x allein',d:'Nur das Freistellen von x, zum Beispiel 5x = 35 oder −4x = −12. Mit Regel zum Nachlesen.'}];
+const RM='Plus oder Minus vor der Klammer: Bei + bleiben die Vorzeichen in der Klammer, bei − werden alle umgedreht.',RF='Zahl vor der Klammer: Multipliziere sie mit jedem Teil in der Klammer. Beispiel: 2(x − 3) = 2x − 6.';
+const LABELS=['Klammern auflösen','Gleichartige Terme zusammenfassen','x-Terme links, Zahlen rechts','Nach x auflösen'];
+let lvl=0,Q=[],i=0,first=0,total=0,locked=false,cur=null;
+
+function makeRound(l){const out=[],seen=new Set(),n=l===4||l===5?10:8;let g=0;
+ while(out.length<n&&g++<500){let q;
+  if(l===0)q=genMC();
+  else if(l===1)q=genSolve('t2',Math.random()<.2);
+  else if(l===2)q=genSolve('t5',Math.random()<.2);
+  else if(l===3)q=genSolve(pickOne(['t1','t3','t4']),Math.random()<.25);
+  else if(l===5)q=genFree(Math.random()<.2);
+  else q=out.length<2?genMC():genSolve(pickOne(['t1','t2','t5']),Math.random()<.2);
+  if(!seen.has(q.key)){seen.add(q.key);out.push(q)}}
+ return out}
+
+function menu(){$('#app').innerHTML=`<a href="gleichungen.html" style="color:var(--blue)">← Gleichungen</a><h1>Gleichungen üben</h1><p class="sub">Training für die Kurzprobe, aufgebaut wie die Lernlandkarte. Wähle eine Stufe.</p>`+
+ [5,0,1,2,3,4].map(k=>[LV[k],k]).map(([v,k])=>`<button class="lv" onclick="start(${k})"><b>${v.t}</b><span>${v.d}</span></button>`).join('')}
+function start(l){lvl=l;Q=makeRound(l);i=0;first=0;total=0;show()}
+function head(){return `<div class="top"><span>Aufgabe ${Math.min(i+1,Q.length)} von ${Q.length}</span><button class="link" onclick="menu()">Stufe wählen</button></div><div class="bar"><i style="width:${i/Q.length*100}%"></i></div>`}
+
+function show(){cur=Q[i];cur.h=0;cur.helped=false;locked=false;let h=head()+'<div class="card">'+(lvl===5?RULEBOX:'');
+ if(cur.kind==='mc'){h+=`<p class="lead">Löse die Klammer auf und fasse zusammen.</p><p class="eq">${cur.q}</p>`+cur.opts.map((o,j)=>`<button class="opt" onclick="choose(${j})">${o}</button>`).join('')+'<button class="help" id="hb" onclick="help()">Ich brauche Hilfe</button><div id="hp"></div><div id="fb"></div></div>'}
+ else{h+=`<p class="lead">Löse nach x auf.</p><p class="eq">${cur.eq}</p><div class="row"><input id="ans" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Lösung für x" placeholder="x = "><button class="chip" aria-label="Minus" onclick="ins('−')">−</button><button class="chip" aria-label="Bruchstrich" onclick="ins('/')">/</button></div><button class="btn" id="go" onclick="check()">Prüfen</button><button class="help" id="hb" onclick="help()">Ich brauche Hilfe</button><div id="hp"></div><div id="fb"></div></div>`}
+ $('#app').innerHTML=h;const a=$('#ans');if(a){a.addEventListener('keydown',e=>{if(e.key==='Enter')locked?next():check()});a.focus()}}
+function ins(c){const a=$('#ans');if(!a||locked)return;a.value+=c;a.focus()}
+function score(ok){const hb=$('#hb');if(hb)hb.style.display='none';if(!cur.retry){total++;if(ok&&!cur.helped)first++;if(!ok)Q.push({...cur,retry:true})}}
+const DIVH=q=>{const c=q.aL-q.aR;return c===1?'Hier steht x schon allein. Das ist die Lösung.':`Vor dem x steht ${num(c)}. Das heißt: ${num(c)} mal x. Das Gegenteil von mal ist geteilt. Teile beide Seiten durch ${num(c)}.${c<0?' Minus durch Minus ergibt Plus.':''}`};
+const RULEBOX='<details><summary>Regel zum Nachlesen</summary><p>Mache auf beiden Seiten die Gegenoperation:</p><p class="m">x + 4 = 10 → − 4<br>x − 4 = 10 → + 4<br>5x = 35 → : 5</p><p>Die Zahl direkt vor x heißt „mal“. Das Gegenteil von mal ist geteilt.</p></details>';
+function help(){if(locked)return;cur.helped=true;cur.h++;
+ const hs=cur.hints||(cur.kind==='mc'?[cur.rule,`Zwischenschritt: <span class="m">${cur.q} = ${cur.ex}</span><br>Fasse jetzt zusammen.`]:[cur.rule,...cur.steps.slice(0,3).map((s,k)=>`Schritt ${k+1}: ${LABELS[k]}<br><span class="m">${s}</span>`),DIVH(cur)]);
+ $('#hp').innerHTML=hs.slice(0,cur.h).map(t=>`<div class="hint">${t}</div>`).join('');
+ if(cur.h>=hs.length){const b=$('#hb');b.disabled=true;b.textContent='Mehr Hilfe gibt es nicht'}}
+function nextBtn(){return `<button class="btn next" onclick="next()">${i+1<Q.length?'Weiter':'Ergebnis ansehen'}</button>`}
+
+function choose(j){if(locked)return;locked=true;const ok=cur.opts[j]===cur.right;score(ok);
+ document.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;if(cur.opts[k]===cur.right)b.classList.add('ok');else if(k===j)b.classList.add('bad')});
+ $('#fb').innerHTML=`<div class="res ${ok?'ok':'bad'}">${ok?'Richtig.':'Nicht ganz.'}</div><p>${cur.rule}</p><p class="m">${cur.q} = ${cur.ex} = ${cur.right}</p>`+nextBtn()}
+
+function side(a,b,xs){let t=a?`${num(a)}·${xs}`:'';if(b)t+=t?' '+signed(b):num(b);return t||'0'}
+function check(){if(locked)return;const x=parse($('#ans').value);
+ if(!x){$('#fb').innerHTML='<p class="note">Gib eine Zahl ein, zum Beispiel 4, −2, 1,5 oder 5/3.</p>';return}
+ locked=true;const ok=eq(x,cur.sol);score(ok);$('#ans').readOnly=true;$('#go').disabled=true;
+ const xs=(x.d>1||x.n<0)?`(${str(x)})`:str(x),vL=add(mul(F(cur.aL),x),F(cur.bL)),vR=add(mul(F(cur.aR),x),F(cur.bR)),same=eq(vL,vR);
+ const steps=`<ol class="steps">`+cur.steps.map((s,k)=>`<li><b class="n s${k+1}">${k+1}</b><div><small>${(cur.labels||LABELS)[k]}</small><span class="m">${s}</span></div></li>`).join('')+'</ol>';
+ $('#fb').innerHTML=`<div class="res ${ok?'ok':'bad'}">${ok?'Richtig: x = '+str(cur.sol):'Nicht ganz. Richtig ist x = '+str(cur.sol)+'.'}</div>
+ <h3>Kontrolle mit x = ${str(x)}</h3><div class="probe"><p>Links: <span class="m">${cur.aL?side(cur.aL,cur.bL,xs)+' = ':''}${str(vL)}</span></p><p>Rechts: <span class="m">${cur.aR?side(cur.aR,cur.bR,xs)+' = ':''}${str(vR)}</span></p><p>${same?'Beide Seiten sind gleich ('+str(vL)+'), die Probe stimmt.':'Links kommt '+str(vL)+' heraus, rechts '+str(vR)+'. Die Seiten sind verschieden, die Probe stimmt nicht.'}</p></div>`+
+ (ok?`<details><summary>Lösungsweg ansehen</summary>${steps}</details>`:`<h3>Lösungsweg</h3>${steps}`)+nextBtn()}
+
+function next(){i++;i<Q.length?show():finish()}
+function finish(){const r=total?first/total:0;
+ $('#app').innerHTML=`<h1>Geschafft</h1><div class="card"><p class="lead">${LV[lvl].t}</p><p class="score">${first} von ${total}</p><p class="lead">beim ersten Versuch und ohne Hilfe richtig</p><p>${r===1?'Alles beim ersten Versuch richtig.':r>=.7?'Gut. Schau dir die falschen Aufgaben nochmal an.':'Übe diese Stufe nochmal, bis die Schritte sitzen.'}</p><div class="gap"></div><button class="btn" onclick="start(${lvl})">Nochmal mit neuen Aufgaben</button><div class="gap"></div><button class="link" onclick="menu()">Andere Stufe wählen</button></div>`}
+menu();
+</script></body></html>
