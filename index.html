@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Schule</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Schule">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#eff6ff;color:#0f172a;
+  padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));
+  min-height:100vh;display:flex;flex-direction:column;align-items:center}
+h1{font-size:2.2rem;margin:12px 0 4px}
+p.sub{margin:0 0 28px;color:#475569;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;width:100%;max-width:640px}
+a.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  min-height:180px;border-radius:24px;color:#fff;text-decoration:none;font-weight:700;font-size:1.5rem;
+  box-shadow:0 6px 16px rgba(15,23,42,.18);transition:transform .12s}
+a.tile:active{transform:scale(.97)}
+a.tile .ic{font-size:3.4rem;line-height:1}
+a.tile small{font-weight:400;font-size:.95rem;opacity:.9}
+.v{background:#7c3aed}.m{background:#2563eb}.n{background:#059669}.d{background:#ea580c}
+</style>
+</head>
+<body>
+<h1>Schule</h1>
+<p class="sub">Was möchtest du heute üben?</p>
+<main class="grid">
+  <a class="tile v" href="vokabeln/"><span class="ic">🔤</span>Vokabeln<small>Englisch</small></a>
+  <a class="tile m" href="mathe/"><span class="ic">📐</span>Mathe<small>Gleichungen &amp; Garage</small></a>
+  <a class="tile n" href="nt/"><span class="ic">🧲</span>NT<small>Natur &amp; Technik</small></a>
+  <a class="tile d" href="deutsch/"><span class="ic">📖</span>Deutsch<small>Sachtexte</small></a>
+</main>
+</body>
+</html>
