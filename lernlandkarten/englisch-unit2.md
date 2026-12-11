@@ -43,6 +43,12 @@ Cousin und Cousine lernen sich über ihre Familien und Orte kennen.
 
 Nicht zu Unit 2 gehören die Language files auf denselben Seiten für will-future (LF 5, Revision 3) und Relativsätze (LF 9, Unit 1).
 
+Im Workbook kommen außerdem Wiederholungsthemen vor, die nicht neu sind:
+will-future und Steigerung (Vergleiche mit "warmer", "colder", "better") in der Wiederholung
+(Workbook S. 28), simple past beim Schreiben einer Bildgeschichte (Workbook S. 23, Verbliste im Buch S. 236).
+Das Language file Kompakt (Workbook S. 57-58) enthält die Regeln zu going to und Adverbien noch einmal
+kurz und dazu zwei Themen, die zu anderen Units gehören: Relativsätze (Unit 1) und Wortstellung (Unit 3).
+
 ## Alltags- und Sprachhandlungen
 - **Flughafen und Bahnhof (S. 47):** Weg zum Abflug, Bordkarte, Gepäck, Gate. Am Bahnhof Fahrkarte kaufen, einfache Fahrt, Abfahrtszeit, Bahnsteig.
 - **Anweisungen (S. 48):** Fahrkartenautomat bedienen. Außerdem ein zweiminütiger Vortrag über öffentlichen Nahverkehr (Vorteile, Nachteile, Umwelt).
@@ -57,6 +63,35 @@ Fünf Bereiche der Selbsteinschätzung:
 4. einen Dialog üben
 5. eine E-Mail schreiben (mindestens 80 Wörter)
 
+## Workbook Unit 2 (S. 16 bis 28), Inhalt in Kürze
+| Seite | Bereich | Was geübt wird |
+|---|---|---|
+| 16 | Hörverstehen | Dialog zweier Jugendlicher, in Sätzen je einen Fehler finden und verbessern; Fragen zum Dialogende |
+| 17 | Wortschatz | Wörter zu Bildern in Wortgruppen sortieren (Tiere in Alaska, Aktivitäten und Sehenswürdigkeiten im Nationalpark, Dinge in Florida) |
+| 18 | Themen | Aussagen den zwei Festen zuordnen (eins, das andere oder beide); kurzer Text, ob man lieber Alaska oder Florida besuchen würde |
+| 19 | Story | Fragen zur Geschichte beantworten; Meinungssatz zu Feiern und Familientraditionen; Wörter aus einem Zahlencode entschlüsseln |
+| 20 | Going to | Sätze zu Bildern und zu den Ferienplänen mehrerer Personen bilden (Aussage und Verneinung); Partnerfragen |
+| 21 | Going to und Adverbien | Lückentext mit going to (bejaht und verneint); Adjektive in Adverbien umwandeln |
+| 22 | Wordpower | Satzanfänge passenden Antworten zuordnen; Wörter im Text auswählen (Zeitform und Wortart); Kreuzworträtsel zum Wortschatz der Unit |
+| 23 | Schreiben | Bildgeschichte mit mindestens 80 Wörtern, mit Zeitangaben und simple past |
+| 24-25 | Lesen und Hören | Text über eine amerikanische Astronautin: Absätze ordnen und Steckbrief ausfüllen; Gespräche am Flughafen: richtig oder falsch, Durchsagen verbessern |
+| 26 | Vermitteln | Gespräch am Bahnhof, Informationen sinngemäß zwischen Deutsch und Englisch weitergeben |
+| 27 | What I can do | Selbsttest mit Ampel (siehe unten) |
+| 28 | Revision | Dialog in die richtige Reihenfolge bringen; Wettervorhersage mit will und Steigerung |
+
+### Seite 27 "What I can do" (wahrscheinlich nah am Testformat)
+Vier Aufgabenarten, jeweils mit Verweis auf die zugehörigen Workbook-Seiten:
+1. Informationen über eine Veranstaltung: vier kurze englische Sätze ins Deutsche übersetzen
+   (wann sie stattfindet, wie lange sie dauert, Stimmung, Musik und Essen). Verweis: S. 18.
+2. Über Pläne sprechen: drei eigene Beispiele mit going to nennen. Verweis: S. 20 bis 21.
+3. Sagen, wie etwas geschieht: Lücken in einem Kurztext mit Adverbien füllen (auch die Ausnahme zu "good"). Verweis: S. 21.
+4. Am Flughafen: vier englische Sätze ins Deutsche übersetzen (Abflughalle, Flüssigkeiten im Gepäck, Bordkarte, Abflug-Gate). Verweis: S. 25.
+
+### Lösungen
+Im Anhang des Workbooks (S. 62) gibt es Lösungen nur für die Wiederholungsaufgaben
+(Dialog ordnen, Wetter). Für die Unit-Übungen auf S. 16 bis 27 liegen keine Lösungen vor.
+Eigene Lösungen müssten wir selbst erarbeiten und sicher prüfen.
+
 ## Vokabeln
 Alle Wörter der Unit stehen im Vokabeltrainer (Datenbank `vt_vocab`).
 Bereich "Unit 2", Seite 178 bis 182 im Vokabelteil. Abgleich mit dem Buch am 2026-12-08
@@ -67,7 +102,7 @@ Passende Wortlisten im Buch: Wordbank 3, 4 und 5 (S. 166 bis 168).
 - Test-Termin und genaue Testinhalte laut Lehrerin
 - Lernlandkarte der Lehrerin zu Unit 2
 - Hausaufgaben und Arbeitsblätter
-- Workbook Unit 2 (S. 16 bis 27, mit Testseite S. 27 und Lösungen, falls vorhanden)
+- Workbook Unit 2: erledigt (S. 16 bis 28 und Language File Kompakt S. 57 bis 58)
 - More practice (S. 108 bis 112)
 
 ## Idee für später (noch nicht gebaut)
