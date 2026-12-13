@@ -81,3 +81,15 @@ abgeleitet, nicht aus dem Gedächtnis erfunden.
   Inhalten zusätzlich `lehrplan-pruefer`.
 - Der Stop-Hook meldet "unpushed commit(s)" auch dann, wenn schon gepusht ist
   (flacher Klon). Mit `git ls-remote origin <branch>` gegen `git rev-parse HEAD` prüfen.
+
+## Brain
+Markus' gemeinsames Gedächtnis liegt im Repo G07d1/Brain.
+- Zu Beginn jeder Session: Brain einbinden, dann
+  profil.md, regeln.md und projekte/schule.md lesen.
+  Die Regeln dort gelten auch hier.
+- Ist das Brain nicht erreichbar: Markus sofort
+  Bescheid geben, nicht ohne weitermachen.
+- Am Ende der Session: Änderungen für
+  projekte/schule.md im Brain vorschlagen (Stand,
+  Entscheidungen, nächste Schritte) und erst nach
+  Markus' Go committen.
