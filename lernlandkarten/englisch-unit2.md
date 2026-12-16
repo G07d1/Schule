@@ -92,6 +92,31 @@ Im Anhang des Workbooks (S. 62) gibt es Lösungen nur für die Wiederholungsaufg
 (Dialog ordnen, Wetter). Für die Unit-Übungen auf S. 16 bis 27 liegen keine Lösungen vor.
 Eigene Lösungen müssten wir selbst erarbeiten und sicher prüfen.
 
+## Aufgaben im Unterricht (Stand 16.12.2026, Plattform der Schule)
+Bisher bearbeitet wurde nur der Anfang der Unit (Buch S. 34 bis 37, Thema Alaska und Florida).
+Eigene Zusammenfassung, keine Aufgabentexte.
+- **Warm up "Describing pictures":** Bilder mit dem Partner beschreiben, danach die Meinung
+  in der Klasse teilen. Hilfe: ein Leitfaden zum Bilderbeschreiben.
+- **Buch S. 34, Aufgabe 1 (Two families):** sieben Aussagen zu den zwei Familien als wahr,
+  falsch oder "steht nicht im Text" einordnen.
+- **Buch S. 34/35:** Fotos aus Alaska und Florida mit Satzbausteinen beschreiben
+  (In picture ... I can see ..., In the foreground/background there is/are ...);
+  Slideshow "Two states": Themen erkennen und Aussagen Alaska oder Florida zuordnen.
+- **Online-Übung "Germany, Alaska or Florida?":** Kärtchen (Größe, Einwohnerzahl, größte Stadt,
+  Fotos) den drei Spalten Florida, Germany und Alaska zuordnen.
+- **Online-Übung "Comparing the three states":** sechs Fragen mit Auswahl aus vier Antworten.
+  Es geht um die Steigerung (zum Beispiel "bigger" statt "big"), also um Vergleiche.
+- **Bonus "Talking about nature":** Wörter zur Natur (zum Beispiel blauer Himmel, Wald, See,
+  Berge, Palmen) zwei Fotos zuordnen. Dazu: die **Wörter auf Seite 180 lernen**
+  (von "wildlife" bis "space"), mit Quizlet-Link.
+- **Ich kann (aus der Lernliste):** wichtige Fakten über den Denali- und den Everglades-Nationalpark
+  nennen; Informationen aus einem Hörtext verstehen und zuordnen.
+
+Was daraus folgt:
+- Die **Steigerung** kommt schon in Unit 2 vor (Online-Übung), nicht nur als Wiederholung im Workbook (S. 28).
+- Going to und Adverbien (Buch S. 44 bis 46) waren bisher nicht dran.
+- Die Wörter von Seite 180 liegen schon im Vokabeltrainer (Unit 2, S. 178 bis 182).
+
 ## Vokabeln
 Alle Wörter der Unit stehen im Vokabeltrainer (Datenbank `vt_vocab`).
 Bereich "Unit 2", Seite 178 bis 182 im Vokabelteil. Abgleich mit dem Buch am 2026-12-08
@@ -101,7 +126,7 @@ Passende Wortlisten im Buch: Wordbank 3, 4 und 5 (S. 166 bis 168).
 ## Noch zu sammeln
 - Test-Termin und genaue Testinhalte laut Lehrerin
 - Lernlandkarte der Lehrerin zu Unit 2
-- Hausaufgaben und Arbeitsblätter
+- weitere Hausaufgaben und Arbeitsblätter (Stand 16.12.: nur der Unit-Anfang S. 34 bis 37 bekannt)
 - Workbook Unit 2: erledigt (S. 16 bis 28 und Language File Kompakt S. 57 bis 58)
 - More practice (S. 108 bis 112)
 
